@@ -2,6 +2,379 @@
 
 Newest runs first. Each section lists the vital articles added that run.
 
+## 2026-12-02  (incremental)
+
+- Run at: 2026-12-02T00:40:25Z
+- Total titles in list: **41533**
+- New this run: **344**
+
+### Arts (+24)
+- A Visit from St. Nicholas
+- Anabasis (Xenophon)
+- Aşk-ı Memnu (2008 TV series)
+- Bow (music)
+- Chicago (musical)
+- Church of the Nativity
+- Contempt (film)
+- Duino Elegies
+- Guidebook
+- Humayun's tomb
+- Investiture of the Gods
+- Island of the Dead (paintings)
+- Jaisalmer Fort
+- Megalithic Temples of Malta
+- Metronome
+- My Fair Princess
+- Pedagogy of the Oppressed
+- Shoegaze
+- Stick figure
+- Stone spheres of Costa Rica
+- Temple in Jerusalem
+- The Boy Who Cried Wolf
+- The Tramp
+- Yo soy Betty, la fea
+
+### Biology and health sciences (+56)
+- Alcohol (medicine)
+- Ancylostoma duodenale
+- Angina
+- Bad breath
+- Bitterness
+- Black giant squirrel
+- Blood alcohol content
+- Ceiba pentandra
+- Cercopoidea
+- Chest pain
+- Chinese ferret-badger
+- Cinchona
+- Cobitidae
+- Cocoa bean
+- Common degu
+- Common slow worm
+- Conjoined twins
+- Corn smut
+- Cyatheales
+- Cynodon dactylon
+- Cyperus papyrus
+- Developmental disability
+- Dipterocarpaceae
+- Ensifera
+- Ficus benghalensis
+- Foxtail millet
+- Gastritis
+- Giant guitarfish
+- Gigantism
+- Gobiidae
+- Heimlich maneuver
+- Hirsutism
+- Hypoglycemia
+- Indigestion
+- Lingula (brachiopod)
+- Long-billed dowitcher
+- Mealworm
+- Neurodevelopmental disorder
+- Pearl millet
+- Pharyngitis
+- Pollinator
+- Procambarus clarkii
+- Pteraspidomorpha
+- Saltiness
+- Sarus crane
+- Sciadopitys verticillata
+- Siberian roe deer
+- Sinusitis
+- Sisal
+- Small pratincole
+- Sourness
+- Spontaneous generation
+- Swim bladder
+- Vegetation
+- Weakness
+- Zebrafish
+
+### Everyday life (+13)
+- Cheddar
+- Dragée
+- Fufu
+- Gruyère
+- Hairpin
+- Housewife
+- Jollof rice
+- Mafia (party game)
+- Moussaka
+- Pupusa
+- Rebus
+- Turkish delight
+- Ultra-processed food
+
+### Geography (+16)
+- Ban Gioc–Detian Falls
+- Dades Gorges
+- Kamakura
+- Kavango–Zambezi Transfrontier Conservation Area
+- Kismayo
+- Kure
+- Londrina
+- M'zab
+- Niger Delta
+- Northeast Greenland National Park
+- Oyo City
+- Pasto
+- Quy Nhơn (city)
+- Taihu
+- Tumucumaque Mountains National Park
+- Vũng Tàu (city)
+
+### History (+19)
+- 1980 Turkish coup d'état
+- Deportation of the Chechens and Ingush
+- First Nagorno-Karabakh War
+- Flight and expulsion of Germans during and after World War II
+- Haitian crisis
+- Hampi
+- History of opera
+- History of the internet
+- Inquisition of Goa
+- Internal resistance to apartheid in South Africa
+- Kingdom of Italy (Holy Roman Empire)
+- Kingdom of the Lombards
+- Kuk Swamp
+- Muisca confederations
+- Mỹ Sơn Sanctuary
+- Ottonian Renaissance
+- Second Crusade
+- Terra Mariana
+- Wends
+
+### Mathematics (+22)
+- AM–GM inequality
+- Bubble sort
+- Central angle
+- Chord (geometry)
+- Complexity class
+- Computational complexity
+- Disk (mathematics)
+- Ergodic theory
+- Euler–Maclaurin formula
+- Geometric progression
+- Heron's formula
+- Homogeneous function
+- Inscribed angle
+- Intercept theorem
+- Invertible matrix
+- Logical conjunction
+- Logical disjunction
+- Millennium Prize Problems
+- Square matrix
+- Thales's theorem
+- Triangular number
+- Triangulation
+
+### People (+51)
+- Abdullahi Yusuf Ahmed
+- Abeid Karume
+- Alassane Ouattara
+- Apolinario Mabini
+- Bill Cosby
+- D. H. Lawrence
+- Damdin Sükhbaatar
+- Dieter Rams
+- Edward Bernays
+- Edwin Lutyens
+- Emperor Ming of Han
+- Emperor Taizong of Song
+- Fasilides
+- Francis Picabia
+- Frumentius
+- Giacomo Casanova
+- Guru Dutt
+- Hage Geingob
+- Hristo Botev
+- Idia
+- Israel Gelfand
+- Jean Moulin
+- Joseph Wright of Derby
+- Juba II
+- Karađorđe
+- Laura Esquivel
+- Lawrence Kohlberg
+- Lee Jae Myung
+- Lester Bangs
+- Louis-Auguste Blanqui
+- Maria Leopoldina of Austria
+- Meng Haoran
+- Moïse Tshombe
+- Niels Steensen
+- Obafemi Awolowo
+- Perdiccas
+- Philippe Pinel
+- Phạm Văn Đồng
+- Ptolemy VIII Physcon
+- Ri Chun-hee
+- Robert Watson-Watt
+- Rodolfo Graziani
+- Sammo Hung
+- Shihab al-Din Yahya ibn Habash Suhrawardi
+- Trường Chinh
+- Vachaspati Misra
+- Vasil Levski
+- Wang Tao (translator)
+- Whina Cooper
+- William Golding
+- Yoasobi
+
+### Philosophy and religion (+27)
+- Aesthetic taste
+- Ashur (god)
+- Authenticity (philosophy)
+- Bagua
+- Certainty
+- Cupid
+- Cynicism (philosophy)
+- Definition
+- First principle
+- Functionalism (philosophy of mind)
+- Fáfnir
+- Intention
+- Intuition
+- Justification (epistemology)
+- Nature worship
+- Necessity and sufficiency
+- Panpsychism
+- Papa Legba
+- Phenomenalism
+- Possible world
+- Property (philosophy)
+- Ship of Theseus
+- Sin (god)
+- Solipsism
+- Tiamat
+- Trolley problem
+- Understanding
+
+### Physical sciences (+28)
+- Alkylation
+- Atomic, molecular, and optical physics
+- Bayer designation
+- Bentonite
+- Bond dissociation energy
+- Catastrophism
+- Color term
+- Galvanic corrosion
+- Heterocyclic compound
+- Hydrogen-like atom
+- Indole
+- Kerr effect
+- Lagrangian (field theory)
+- Laterite
+- Lattice energy
+- Metasomatism
+- Negative resistance
+- Nickeline
+- Ontology (information science)
+- Photochromism
+- Photoluminescence
+- Pyxis (constellation)
+- Raman scattering
+- Second-harmonic generation
+- Spectral color
+- Supersonic speed
+- Uniformitarianism
+- Volcanic eruption
+
+### Society and social sciences (+51)
+- Anti-intellectualism
+- Asian Infrastructure Investment Bank
+- Balkanization
+- Bank of England
+- Cape Verdean Creole
+- China Merchants Group
+- Chuquicamata
+- Construction worker
+- Constructivism (international relations)
+- Death by burning
+- Democratic backsliding
+- Dhimmi
+- Dolmen
+- Economic sanctions
+- Elder (administrative title)
+- Gas chamber
+- Higher education
+- Intelligentsia
+- Kiribati language
+- Korean People's Army
+- Labour Day
+- Lethal injection
+- Liberalism (international relations)
+- Liquid consonant
+- Marshal
+- Ministry (government department)
+- Mossi people
+- Music journalism
+- OCP Group
+- Pakistan Armed Forces
+- Park ranger
+- Personal pronoun
+- Pride parade
+- Production-possibility frontier
+- Quantity theory of money
+- Realism (international relations)
+- RedNote
+- Reform
+- Republic of Korea Armed Forces
+- Royal Thai Armed Forces
+- Scalping
+- Scientific literature
+- Special education
+- Stoning
+- Tatmadaw
+- Tour guide
+- Turkish Armed Forces
+- University of Constantinople
+- University of Michigan
+- Weber–Fechner law
+- Yezidis
+
+### Technology (+37)
+- Banaue Rice Terraces
+- Buckle
+- Cam (mechanism)
+- Chinese room
+- Crank (mechanism)
+- Dike Kokaral
+- Disconnector
+- Drive shaft
+- Duct tape
+- Efficient energy use
+- Electronic filter
+- Fallow
+- Galvanometer
+- Goniometer
+- Interface (computing)
+- Katana
+- Label
+- Lacquer
+- Memory management
+- Micrometer (device)
+- Mixed farming
+- Mousetrap
+- Open-hearth furnace
+- Open-source software
+- Pin
+- Port of Antwerp
+- Port of Hong Kong
+- Relational database
+- Relational model
+- Sandpaper
+- Sewing needle
+- Spinning (textiles)
+- Staple (fastener)
+- Sticker
+- Ventilation (architecture)
+- Wastewater treatment
+- Windows Media Player
+
+---
 ## 2026-11-01  (incremental)
 
 - Run at: 2026-11-01T12:16:09Z
